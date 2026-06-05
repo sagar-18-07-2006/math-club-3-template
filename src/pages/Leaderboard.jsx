@@ -1,0 +1,3 @@
+import { Section } from '../components/UI.jsx';
+import { leaderboard } from '../data/siteData.js';
+export default function Leaderboard(){return <Section eyebrow="Ranked sequence" title="Leaderboard" text="Top performers are highlighted as points on the club's problem-solving curve."><div className="table-wrap"><table><thead><tr><th>Rank</th><th>Member</th><th>Points</th><th>Solved</th><th>Team</th></tr></thead><tbody>{leaderboard.map(p=><tr key={p.rank} className={p.rank<=3?'top-row':''}><td>#{p.rank}</td><td>{p.name}</td><td>{p.points}</td><td>{p.solved}</td><td>{p.team}</td></tr>)}</tbody></table></div></Section>}

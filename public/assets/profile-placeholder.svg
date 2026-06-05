@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#8be9fd"/><stop offset="1" stop-color="#bd93f9"/></linearGradient></defs>
+  <rect width="240" height="240" rx="48" fill="#10162b"/>
+  <circle cx="120" cy="92" r="42" fill="url(#g)" opacity=".85"/>
+  <path d="M48 204c12-45 46-70 72-70s60 25 72 70" fill="url(#g)" opacity=".7"/>
+  <text x="120" y="225" text-anchor="middle" fill="#f8f8ff" font-family="Arial" font-size="18">MATH CLUB</text>
+</svg>

@@ -1,0 +1,3 @@
+import { Section, Card } from '../components/UI.jsx';
+import { magazines } from '../data/siteData.js';
+export default function Magazine(){return <Section eyebrow="Annual publication" title="Yearly Magazine" text="A yearly integral of writings, puzzles, editorials, event reports, and student creativity."><div className="grid">{magazines.map(m=><Card key={m.title}><div className="cover">∫<span>{m.year}</span></div><span className="tag">{m.status}</span><h3>{m.title}</h3><p>{m.description}</p><small>{m.edition}</small><ul>{m.highlights.map(h=><li key={h}>{h}</li>)}</ul><button className="mini-btn">View magazine</button></Card>)}</div></Section>}
